@@ -109,8 +109,8 @@
                 "day": "Saturday",
                 "hours": [
                     "10:00 AM to 12:00 PM",
-                    "12:00 PM to 02:30 PM Closed for Private Party",
-                    "02:30 PM to 04:00 PM",
+                    "12:00 PM to 02:00 PM Closed for Private Party",
+                    "02:00 PM to 04:00 PM",
                     "04:00 PM to 07:00 PM Closed for Private Party"
                 ],
                 "rates": [
@@ -131,8 +131,8 @@
                 "day": "Sunday",
                 "hours": [
                     "11:00 AM to 12:00 PM",
-                    "12:00 PM to 2:30 PM Closed for Private Party",
-                    "2:30 PM to 4:00 PM",
+                    "12:00 PM to 02:30 PM Closed for Private Party",
+                    "02:30 PM to 4:00 PM",
                     "04:00 PM to 07:00 PM Closed for Private Party"
                         ],
                 "rates": [
