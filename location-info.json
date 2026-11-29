@@ -70,7 +70,7 @@
             {
                 "day": "Thursday",
                 "hours": [
-                    "Closed"
+                    "10:00 AM to 08:00 PM"
                 ],
                 "rates": [
                     {
@@ -221,7 +221,7 @@
             {
                 "day": "Thursday",
                 "hours": [
-                     "Closed"
+                     "01:00 PM to 07:00 PM"
                 ],
                 "rates": [
                     {
@@ -240,8 +240,7 @@
             {
                 "day": "Friday",
                 "hours": [
-                    "01:00 PM to 04:00 PM",
-                    "04:00 PM to 07:00 PM Closed for Private Party"
+                    "01:00 PM to 07:00 PM"
                 ],
                 "rates": [
                     {
