@@ -216,7 +216,7 @@
             {
                 "day": "Thursday",
                 "hours": [
-                     "Closed" 
+                     "01:00 PM to 07:00 PM" 
                 ],
                 "rates": [
                     {
@@ -235,7 +235,7 @@
             {
                 "day": "Friday",
                 "hours": [
-                    "Closed"
+                    "01:00 PM to 07:00 PM"
                 ],
                 "rates": [
                     {
